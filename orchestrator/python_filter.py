@@ -486,6 +486,7 @@ def filter_and_classify(raw_json_path: str) -> dict:
 
     # Title patterns that indicate wrong role type (skip)
     WRONG_ROLE_TITLE_PATTERNS = [
+        r"\bfreelance\b", r"\bpart-?time\b", r"\bgig\b", r"\bcontract(?:or)?\b(?!\s*to\s*hire)",
         r"\b(?:data\s+)?analyst\s+(?:ii|iii|iv|lead|manager|director)\b",
         r"\banalytics\s+(?:lead|manager|director|engineer)\b",
         r"\b(?:engineering|product|program|project)\s+manager\b",
