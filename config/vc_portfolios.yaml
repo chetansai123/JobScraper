@@ -1,0 +1,71 @@
+portfolios:
+  - vc: "100x.vc"
+    companies:
+      - name: "Xelpmoc Design"
+        careers_url: "https://xelpmoc.in/careers"
+        ats: direct
+        tier: D
+
+  - vc: "Sequoia Surge India"
+    companies:
+      - name: "Kreditbee"
+        careers_url: "https://kreditbee.in/careers"
+        ats: direct
+        tier: D
+      - name: "Jar"
+        careers_url: "https://myjar.app/careers"
+        ats: direct
+        tier: D
+      - name: "Freo"
+        careers_url: "https://freo.money/careers"
+        ats: direct
+        tier: D
+
+  - vc: "Blume Ventures"
+    companies:
+      - name: "Unacademy"
+        careers_url: "https://unacademy.com/careers"
+        ats: direct
+        tier: C
+      - name: "Slice"
+        careers_url: "https://sliceit.com/careers"
+        ats: ashby
+        tier: C
+      - name: "Cashfree"
+        careers_url: "https://www.cashfree.com/careers"
+        ats: direct
+        tier: C
+
+  - vc: "Elevation Capital"
+    companies:
+      - name: "Meesho"
+        careers_url: "https://meesho.io/careers"
+        ats: greenhouse
+        tier: B
+      - name: "ShareChat"
+        careers_url: "https://sharechat.com/careers"
+        ats: direct
+        tier: B
+      - name: "Spinny"
+        careers_url: "https://www.spinny.com/careers"
+        ats: direct
+        tier: D
+
+  - vc: "Accel India"
+    companies:
+      - name: "BrowserStack"
+        careers_url: "https://www.browserstack.com/careers"
+        ats: lever
+        tier: C
+      - name: "Freshworks"
+        careers_url: "https://careers.freshworks.com"
+        ats: greenhouse
+        tier: C
+      - name: "Chargebee"
+        careers_url: "https://www.chargebee.com/careers"
+        ats: lever
+        tier: C
+      - name: "Postman"
+        careers_url: "https://www.postman.com/careers"
+        ats: lever
+        tier: C

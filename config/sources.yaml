@@ -1,0 +1,77 @@
+sources:
+  startup:
+    - name: wellfound
+      type: browser
+      enabled: true
+    - name: ycombinator
+      type: browser
+      enabled: true
+    - name: cutshort
+      type: browser
+      enabled: true
+    - name: instahyre
+      type: browser
+      enabled: true
+    - name: foundit
+      type: browser
+      enabled: true
+    - name: hackernews
+      type: api
+      enabled: true
+    - name: greenhouse
+      type: api
+      enabled: true
+    - name: lever
+      type: api
+      enabled: true
+    - name: ashby
+      type: api
+      enabled: true
+    - name: workable
+      type: api
+      enabled: true
+    - name: smartrecruiters
+      type: api
+      enabled: true
+
+  remote:
+    - name: remoteok
+      type: api
+      enabled: true
+    - name: remotive
+      type: api
+      enabled: true
+    - name: weworkremotely
+      type: api
+      enabled: true
+    - name: workingnomads
+      type: api
+      enabled: true
+    - name: himalayas
+      type: browser
+      enabled: true
+    - name: remote_co
+      type: browser
+      enabled: true
+    - name: arc_dev
+      type: browser
+      enabled: true
+    - name: four_day_week
+      type: browser
+      enabled: true
+    - name: reddit
+      type: social
+      enabled: true
+
+  india:
+    - name: careers_page
+      type: browser
+      enabled: true
+    - name: foundit
+      type: browser
+      enabled: true
+
+  linkedin:
+    - name: linkedin_posts
+      type: social
+      enabled: true

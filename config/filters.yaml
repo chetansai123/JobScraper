@@ -1,0 +1,59 @@
+max_exp_years: 3
+min_salary_lpa: 16        # India roles only; remote USD/EUR: no floor
+min_relevance_score: 0    # score is sorting only, not a gate
+
+blocked_companies:
+  - TCS
+  - Tata Consultancy Services
+  - Infosys
+  - Wipro
+  - Capgemini
+  - Accenture
+  - HCL Technologies
+  - HCL Tech
+  - Cognizant
+  - Tech Mahindra
+  - Mphasis
+  - Hexaware
+  - Coforge
+  - Birlasoft
+  - Zensar Technologies
+  - KPIT Technologies
+  - LTIMindtree
+  - Persistent Systems
+  - UST Global
+  - UST
+  - Virtusa
+  - CGI Inc
+  - Movate
+
+blocked_title_keywords:
+  - QA Engineer
+  - Quality Assurance
+  - Data Scientist
+  - Machine Learning
+  - ML Engineer
+  - DevOps
+  - SRE
+  - iOS Developer
+  - Android Developer
+  - Product Manager
+  - UI/UX Designer
+  - Sales
+  - Marketing
+
+reject_stack_keywords:
+  - Angular
+  - Spring Boot
+  - Java Backend
+  - Django
+  - Flask
+  - FastAPI
+  - Ruby on Rails
+  - Laravel
+  - PHP
+  - .NET
+  - ASP.NET
+  - C#
+  - Golang
+  - Go backend

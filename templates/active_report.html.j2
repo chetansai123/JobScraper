@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Jobs — {{ timestamp }}</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f13; color: #e2e8f0; min-height: 100vh; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 32px 40px; border-bottom: 1px solid #2d3748; }
+  .header h1 { font-size: 28px; font-weight: 700; color: #63b3ed; }
+  .header .meta { color: #718096; margin-top: 8px; font-size: 14px; }
+  .header .total { display: inline-block; background: #2b6cb0; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-top: 12px; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 32px 24px; }
+  .section-title { font-size: 20px; font-weight: 700; color: #90cdf4; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #2d3748; text-transform: capitalize; }
+  .section-title .count { font-size: 14px; color: #718096; font-weight: 400; margin-left: 8px; }
+  .job-card { background: #1a202c; border: 1px solid #2d3748; border-radius: 12px; padding: 24px; margin-bottom: 16px; transition: border-color 0.2s; }
+  .job-card:hover { border-color: #4a5568; }
+  .job-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .job-title { font-size: 18px; font-weight: 700; color: #e2e8f0; }
+  .job-company { color: #63b3ed; font-weight: 600; margin-top: 4px; }
+  .score-badge { flex-shrink: 0; background: #2d3748; border-radius: 8px; padding: 6px 12px; text-align: center; }
+  .score-badge .num { font-size: 22px; font-weight: 800; color: #68d391; }
+  .score-badge .label { font-size: 10px; color: #718096; }
+  .job-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 500; }
+  .badge-location { background: #2d3748; color: #a0aec0; }
+  .badge-exp { background: #1a365d; color: #90cdf4; }
+  .badge-salary { background: #1c4532; color: #68d391; }
+  .badge-source { background: #44337a; color: #d6bcfa; }
+  .badge-role { background: #7b341e; color: #fbd38d; }
+  .jd-summary { margin-top: 14px; color: #a0aec0; font-size: 14px; line-height: 1.6; padding: 12px; background: #171923; border-radius: 8px; border-left: 3px solid #4a5568; }
+  .apply-btn { display: inline-block; margin-top: 16px; padding: 10px 24px; background: linear-gradient(135deg, #3182ce, #2b6cb0); color: #fff; border-radius: 8px; font-weight: 600; font-size: 14px; text-decoration: none; transition: opacity 0.2s; }
+  .apply-btn:hover { opacity: 0.85; }
+  .contacts { margin-top: 20px; border-top: 1px solid #2d3748; padding-top: 16px; }
+  .contacts-title { font-size: 12px; color: #718096; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+  .contact-row { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .contact-type { font-size: 11px; font-weight: 700; color: #718096; text-transform: uppercase; width: 80px; flex-shrink: 0; }
+  .contact-name { font-size: 13px; color: #e2e8f0; }
+  .contact-role { font-size: 12px; color: #718096; }
+  .contact-link { font-size: 12px; color: #63b3ed; text-decoration: none; }
+  .contact-link:hover { text-decoration: underline; }
+  .contact-note { font-size: 11px; color: #718096; font-style: italic; }
+  .no-contact { font-size: 12px; color: #4a5568; }
+  .empty-state { text-align: center; color: #4a5568; padding: 60px; }
+  .source-health { background: #1a202c; border: 1px solid #2d3748; border-radius: 12px; padding: 20px; margin-bottom: 32px; }
+  .source-health h3 { color: #718096; font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+  .source-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .source-chip { padding: 4px 10px; border-radius: 6px; font-size: 12px; }
+  .source-chip.good { background: #1c4532; color: #68d391; }
+  .source-chip.warn { background: #5f370e; color: #fbd38d; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Active Jobs Report</h1>
+  <div class="meta">Generated {{ timestamp }}</div>
+  <div class="total">{{ total }} jobs to apply</div>
+</div>
+
+<div class="container">
+
+{% if source_summary %}
+<div class="source-health">
+  <h3>Source Contribution</h3>
+  <div class="source-grid">
+    {% for src, count in source_summary.items() %}
+    <span class="source-chip {% if count >= 5 %}good{% else %}warn{% endif %}">{{ src }}: {{ count }}</span>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+{% if total == 0 %}
+<div class="empty-state">No active jobs found. Check rejected report for filter reasons.</div>
+{% endif %}
+
+{% for source_name, jobs in grouped.items() %}
+<h2 class="section-title">{{ source_name | upper }} <span class="count">{{ jobs|length }} jobs</span></h2>
+
+{% for job in jobs %}
+<div class="job-card">
+  <div class="job-header">
+    <div>
+      <div class="job-title">{{ job.title }}</div>
+      <div class="job-company">{{ job.company }}</div>
+    </div>
+    <div class="score-badge">
+      <div class="num">{{ job.relevance_score }}</div>
+      <div class="label">/10</div>
+    </div>
+  </div>
+
+  <div class="job-meta">
+    {% if job.location %}<span class="badge badge-location">{{ job.location }}</span>{% endif %}
+    {% if job.experience_required %}<span class="badge badge-exp">{{ job.experience_required }}</span>{% endif %}
+    {% if job.salary_range %}<span class="badge badge-salary">{{ job.salary_range }}</span>{% endif %}
+    <span class="badge badge-source">{{ job.source }}</span>
+    <span class="badge badge-role">{{ job.role_type }}</span>
+  </div>
+
+  {% if job.jd_summary %}
+  <div class="jd-summary">{{ job.jd_summary | strip_html }}</div>
+  {% endif %}
+
+  <a class="apply-btn" href="{{ job.apply_url }}" target="_blank" rel="noopener">Apply Now →</a>
+
+  {% if job.contacts %}
+  <div class="contacts">
+    <div class="contacts-title">Contacts for Cold Outreach</div>
+    {% for contact in job.contacts %}
+    <div class="contact-row">
+      <span class="contact-type">{{ contact.type }}</span>
+      <div>
+        <span class="contact-name">{{ contact.name }}</span>
+        <span class="contact-role"> — {{ contact.role }}</span>
+        {% if contact.linkedin_url %}
+        · <a class="contact-link" href="{{ contact.linkedin_url }}" target="_blank">LinkedIn</a>
+        {% endif %}
+        {% if contact.note %}
+        <div class="contact-note">{{ contact.note }}</div>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="contacts">
+    <div class="no-contact">Contact search pending — run ContactAgent on this job</div>
+  </div>
+  {% endif %}
+</div>
+{% endfor %}
+{% endfor %}
+
+</div>
+</body>
+</html>

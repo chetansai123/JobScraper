@@ -1,0 +1,76 @@
+roles:
+  - name: frontend
+    primary_keywords:
+      - React
+      - React.js
+      - Redux
+      - Redux Toolkit
+      - JavaScript
+      - Next.js
+      - Frontend Engineer
+      - Frontend Developer
+      - UI Engineer
+      - UI Developer
+      - React Developer
+      - JavaScript Developer
+      - JS Developer
+    secondary_keywords:
+      - Vue.js       # only if React/JS also present
+      - TypeScript   # only if React/Redux/JS also present
+    hard_reject:
+      - Angular
+      - Vue.js only  # Vue alone without React/JS
+      - TS only      # TypeScript without JS/React
+
+  - name: fullstack
+    primary_keywords:
+      - MERN
+      - Full Stack
+      - Full-Stack
+      - FullStack
+      - React + Node.js
+      - MERN Stack
+      - MERN Stack Developer
+      - Full Stack Developer
+      - Full Stack Engineer
+      - JavaScript Full Stack
+    secondary_keywords:
+      - TypeScript   # acceptable if Node.js/React is primary
+    hard_reject:
+      - Spring Boot
+      - Java Backend
+      - .NET
+      - C#
+      - Django
+      - Ruby on Rails
+      - PHP
+      - Go Backend
+      - MEAN Stack  # Angular-based, not our stack
+
+  - name: backend
+    primary_keywords:
+      - Node.js
+      - NodeJS
+      - Express.js
+      - Express
+      - NestJS
+      - Fastify
+      - JavaScript backend
+      - Backend Developer
+      - Backend Engineer
+      - Node.js Developer
+      - API Developer
+      - Server-side JavaScript
+    secondary_keywords:
+      - TypeScript   # acceptable when Node.js is the runtime
+    hard_reject:
+      - Java
+      - Spring Boot
+      - Python backend
+      - Django
+      - Flask
+      - Go
+      - Ruby
+      - PHP
+      - .NET
+      - C#

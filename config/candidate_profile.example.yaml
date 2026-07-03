@@ -1,0 +1,39 @@
+# Candidate Profile — TEMPLATE
+#
+# Copy this file to `candidate_profile.yaml` (same directory) and fill in your
+# own values. `candidate_profile.yaml` is gitignored — it will never be
+# committed or pushed, so your personal details stay local.
+#
+#   cp config/candidate_profile.example.yaml config/candidate_profile.yaml
+#
+# Every field below is read by orchestrator/python_filter.py at runtime.
+# Leaving a field blank falls back to a safe default noted in the comment.
+
+# Your name — used only in report headers/logs, never sent anywhere external.
+name: ""
+
+# Total years of professional experience, and how it breaks down.
+# Freeform text, shown in generated reports for your own reference.
+total_experience_summary: ""   # e.g. "N years — M yrs at Company A + K yrs at Company B"
+
+# Hard cap: jobs requiring MORE than this many years of experience are rejected.
+# This is the single most important filter knob — set it to your actual YOE + 1.
+max_exp_years: 3
+
+# India-based roles below this stated salary (in LPA — lakhs per annum) are
+# rejected. Remote USD/EUR roles are never subject to this floor.
+min_salary_lpa: 16
+
+# Primary tech stack — used for readability in reports only; the actual
+# keyword matching lives in orchestrator/python_filter.py (FRONTEND_SIGNALS,
+# BACKEND_SIGNALS, FULLSTACK_SIGNALS, WRONG_STACK).
+primary_stack: []            # e.g. ["React", "Redux", "JavaScript", "Node.js", "MERN"]
+secondary_stack: []          # e.g. ["TypeScript", "Vue.js"]
+
+# Where you're based — used for context only (the India-accessibility
+# location logic in python_filter.py is not driven by this field).
+location: ""                 # e.g. "India"
+
+# Contact email — used only if you enable the contact-finder agent's output
+# to reference "your" details; never required for the core pipeline to run.
+email: ""

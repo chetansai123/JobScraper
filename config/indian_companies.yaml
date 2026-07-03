@@ -1,0 +1,290 @@
+companies:
+  # Tier A — MAANG + Global Tech
+  - name: "Google India"
+    careers_url: "https://careers.google.com/jobs/results/?location=India"
+    ats: greenhouse
+    tier: A
+  - name: "Microsoft India"
+    careers_url: "https://careers.microsoft.com/us/en/search-results?keywords=software+engineer&location=India"
+    ats: direct
+    tier: A
+  - name: "Amazon India"
+    careers_url: "https://www.amazon.jobs/en/search?location%5B%5D=IND&job_category%5B%5D=software-development"
+    ats: direct
+    tier: A
+  - name: "Meta India"
+    careers_url: "https://www.metacareers.com/jobs/?roles%5B0%5D=eng&offices%5B0%5D=Bangalore%2C+India"
+    ats: greenhouse
+    tier: A
+  - name: "Adobe India"
+    careers_url: "https://careers.adobe.com/us/en/search-results?keywords=developer&location=India"
+    ats: direct
+    tier: A
+  - name: "Cisco India"
+    careers_url: "https://jobs.cisco.com/jobs/SearchJobs/?21178=%5B169482%5D&21178_format=6020&21187=%5B186%5D&21187_format=6023"
+    ats: direct
+    tier: A
+  - name: "Oracle India"
+    careers_url: "https://careers.oracle.com/jobs/#en/sites/jobsearch/requisitions?keyword=developer&location=India"
+    ats: direct
+    tier: A
+  - name: "SAP India"
+    careers_url: "https://jobs.sap.com/search/?q=developer&locationsearch=India"
+    ats: direct
+    tier: A
+  - name: "Goldman Sachs Tech"
+    careers_url: "https://www.goldmansachs.com/careers/search.html?query=software+engineer&region=INDIA"
+    ats: greenhouse
+    tier: A
+  - name: "PayPal India"
+    careers_url: "https://careers.pypl.com/jobs/#/search?page=1&query=developer&location=India"
+    ats: greenhouse
+    tier: A
+  - name: "Salesforce India"
+    careers_url: "https://careers.salesforce.com/en/jobs/#/search?page=1&query=developer&location=India"
+    ats: direct
+    tier: A
+  - name: "Intuit India"
+    careers_url: "https://jobs.intuit.com/search-jobs/India"
+    ats: direct
+    tier: A
+
+  # Tier B — Indian Unicorns / Fintech
+  - name: "Flipkart"
+    careers_url: "https://www.flipkartcareers.com/#!/joblist"
+    ats: direct
+    tier: B
+  - name: "Swiggy"
+    careers_url: "https://careers.swiggy.com/#jobs"
+    ats: greenhouse
+    tier: B
+  - name: "Zomato"
+    careers_url: "https://www.zomato.com/careers"
+    ats: lever
+    tier: B
+  - name: "Razorpay"
+    careers_url: "https://razorpay.com/jobs/"
+    ats: lever
+    tier: B
+  - name: "PhonePe"
+    careers_url: "https://careers.phonepe.com/"
+    ats: greenhouse
+    tier: B
+  - name: "CRED"
+    careers_url: "https://careers.cred.club/"
+    ats: lever
+    tier: B
+  - name: "Meesho"
+    careers_url: "https://meesho.io/careers"
+    ats: greenhouse
+    tier: B
+  - name: "Groww"
+    careers_url: "https://groww.in/careers"
+    ats: ashby
+    tier: B
+  - name: "Zerodha"
+    careers_url: "https://zerodha.com/careers"
+    ats: ashby
+    tier: B
+  - name: "Dream11"
+    careers_url: "https://www.dream11.com/careers"
+    ats: direct
+    tier: B
+  - name: "BharatPe"
+    careers_url: "https://bharatpe.com/careers"
+    ats: lever
+    tier: B
+  - name: "MakeMyTrip"
+    careers_url: "https://careers.makemytrip.com/"
+    ats: direct
+    tier: B
+  - name: "OYO"
+    careers_url: "https://www.oyorooms.com/careers"
+    ats: greenhouse
+    tier: B
+  - name: "Rapido"
+    careers_url: "https://rapido.bike/careers"
+    ats: ashby
+    tier: B
+  - name: "Delhivery"
+    careers_url: "https://www.delhivery.com/careers"
+    ats: greenhouse
+    tier: B
+  - name: "MPL"
+    careers_url: "https://www.mpl.live/careers"
+    ats: direct
+    tier: B
+  - name: "Nykaa"
+    careers_url: "https://careers.nykaa.com/"
+    ats: direct
+    tier: B
+  - name: "Lenskart"
+    careers_url: "https://www.lenskart.com/careers.html"
+    ats: direct
+    tier: B
+
+  # Tier C — SaaS / Product
+  - name: "Freshworks"
+    careers_url: "https://careers.freshworks.com"
+    ats: greenhouse
+    tier: C
+  - name: "BrowserStack"
+    careers_url: "https://www.browserstack.com/careers"
+    ats: lever
+    tier: C
+  - name: "Postman"
+    careers_url: "https://www.postman.com/careers"
+    ats: lever
+    tier: C
+  - name: "InMobi"
+    careers_url: "https://www.inmobi.com/careers"
+    ats: lever
+    tier: C
+  - name: "CleverTap"
+    careers_url: "https://clevertap.com/careers"
+    ats: direct
+    tier: C
+  - name: "Chargebee"
+    careers_url: "https://www.chargebee.com/careers"
+    ats: lever
+    tier: C
+  - name: "Darwinbox"
+    careers_url: "https://darwinbox.com/careers"
+    ats: workable
+    tier: C
+  - name: "Hasura"
+    careers_url: "https://hasura.io/careers"
+    ats: ashby
+    tier: C
+  - name: "Moengage"
+    careers_url: "https://www.moengage.com/careers"
+    ats: greenhouse
+    tier: C
+  - name: "LeadSquared"
+    careers_url: "https://www.leadsquared.com/careers"
+    ats: workable
+    tier: C
+  - name: "Scaler"
+    careers_url: "https://www.scaler.com/careers"
+    ats: direct
+    tier: C
+  - name: "Unacademy"
+    careers_url: "https://unacademy.com/careers"
+    ats: direct
+    tier: C
+  - name: "PhysicsWallah"
+    careers_url: "https://www.pw.live/careers"
+    ats: direct
+    tier: C
+  - name: "UpGrad"
+    careers_url: "https://www.upgrad.com/careers"
+    ats: direct
+    tier: C
+  - name: "Fi Money"
+    careers_url: "https://fi.money/careers"
+    ats: lever
+    tier: C
+  - name: "Jupiter Money"
+    careers_url: "https://jupiter.money/careers"
+    ats: ashby
+    tier: C
+  - name: "Jar"
+    careers_url: "https://myjar.app/careers"
+    ats: direct
+    tier: C
+  - name: "Simpl"
+    careers_url: "https://getsimpl.com/careers"
+    ats: direct
+    tier: C
+  - name: "Slice"
+    careers_url: "https://sliceit.com/careers"
+    ats: ashby
+    tier: C
+  - name: "Cashfree"
+    careers_url: "https://www.cashfree.com/careers"
+    ats: direct
+    tier: C
+  - name: "Perfios"
+    careers_url: "https://www.perfios.com/careers"
+    ats: direct
+    tier: C
+  - name: "Exotel"
+    careers_url: "https://exotel.com/careers"
+    ats: workable
+    tier: C
+  - name: "Innovaccer"
+    careers_url: "https://innovaccer.com/company/careers"
+    ats: greenhouse
+    tier: C
+  - name: "Sprinklr India"
+    careers_url: "https://www.sprinklr.com/careers"
+    ats: greenhouse
+    tier: C
+  - name: "Vyapar"
+    careers_url: "https://vyaparapp.in/careers"
+    ats: direct
+    tier: C
+  - name: "Open Neobank"
+    careers_url: "https://open.money/careers"
+    ats: direct
+    tier: C
+  - name: "Netcore"
+    careers_url: "https://netcorecloud.com/careers"
+    ats: workable
+    tier: C
+  - name: "WebEngage"
+    careers_url: "https://webengage.com/careers"
+    ats: direct
+    tier: C
+  - name: "ShareChat"
+    careers_url: "https://sharechat.com/careers"
+    ats: direct
+    tier: C
+  - name: "Spinny"
+    careers_url: "https://www.spinny.com/careers"
+    ats: direct
+    tier: D
+  - name: "BlackBuck"
+    careers_url: "https://blackbuck.com/careers"
+    ats: greenhouse
+    tier: B
+  - name: "Udaan"
+    careers_url: "https://udaan.com/jobs"
+    ats: direct
+    tier: B
+  - name: "Moglix"
+    careers_url: "https://moglix.com/careers"
+    ats: direct
+    tier: B
+  - name: "Kreditbee"
+    careers_url: "https://kreditbee.in/careers"
+    ats: direct
+    tier: D
+  - name: "Freo"
+    careers_url: "https://freo.money/careers"
+    ats: direct
+    tier: D
+  - name: "Smallcase"
+    careers_url: "https://smallcase.com/careers"
+    ats: ashby
+    tier: C
+  - name: "Niyo"
+    careers_url: "https://goniyo.com/careers"
+    ats: direct
+    tier: C
+  - name: "Stashfin"
+    careers_url: "https://stashfin.com/careers"
+    ats: direct
+    tier: D
+  - name: "Ofbusiness"
+    careers_url: "https://www.ofbusiness.com/careers"
+    ats: ashby
+    tier: B
+  - name: "Mindtickle"
+    careers_url: "https://www.mindtickle.com/careers"
+    ats: smartrecruiters
+    tier: C
+  - name: "Salesken"
+    careers_url: "https://www.salesken.ai/careers"
+    ats: smartrecruiters
+    tier: D
